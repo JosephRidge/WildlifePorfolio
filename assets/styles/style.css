@@ -1,0 +1,138 @@
+/*  CSS variables we will use through out the code */
+
+:root {
+  --primary-color: #573d1c;
+  --secondary-color: #c8963e;
+  --auxilliary-color: #e3c567;
+  --padding-horizontal: 100px;
+  --font-family: "Poppins", sans-serif;
+  --title-text-size: 48px;
+  --sub-title-text-size: 32px;
+  --small-text-size: 12px;
+  --paragraph-text-size: 16px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: var(--font-family);
+  height: 100vh;
+}
+nav {
+  background-color: var(--primary-color);
+  display: flex;
+  justify-content: space-between;
+  padding: 20px var(--padding-horizontal);
+}
+
+nav > ul {
+  list-style-type: none;
+  display: flex;
+  margin-top: auto;
+  margin-bottom: auto;
+}
+
+nav > ul > li > a {
+  text-decoration: none;
+  color: #fff;
+  padding-right: 8px;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+  padding: 0;
+}
+.page-content {
+  display: flex;
+  padding-left: var(--padding-horizontal);
+  padding-right: var(--padding-horizontal);
+  padding-top: 80px;
+  padding-bottom: 80px;
+  margin-top: auto;
+  margin-bottom: auto;
+}
+
+.page-content-bio {
+  padding: 0px 16px;
+  margin-top: auto;
+  margin-bottom: auto;
+}
+.animal-img {
+  width: 50%;
+  height: 50%;
+  object-fit: cover;
+  border-radius: 20px;
+  margin: 20px;
+}
+
+.title {
+  font-size: var(--title-text-size);
+  padding-top: 4px;
+  color: var(--primary-color);
+}
+
+.sub-title {
+  font-size: var(--sub-title-text-size);
+}
+
+.small-text {
+  font-size: var(--small-text-size);
+  padding-top: 4px;
+  color: var(--primary-color);
+  font-weight: 300;
+}
+
+.paragraph-text {
+  font-size: var(--paragraph-text-size);
+  padding-top: 4px;
+  font-weight: 200;
+}
+
+button {
+  background-color: var(--secondary-color);
+  border: none;
+  padding: 16px 20px;
+  font-size: 24px;
+  margin: 24px 0px;
+  border-radius: 100px;
+  font-weight: 700;
+  color: #fff;
+  transition: 1s;
+}
+
+button:hover {
+  background-color: var(--primary-color);
+  color: var(--auxilliary-color);
+}
+
+@media all and (max-width: 800px) {
+  :root {
+    --primary-color: #573d1c;
+    --secondary-color: #c8963e;
+    --auxilliary-color: #e3c567;
+    --padding-horizontal: 20px;
+  }
+
+  .page-content {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .sub-title {
+    font-size: var(--sub-title-text-size);
+    color: var(--secondary-color);
+  }
+
+  .animal-img {
+    width: 300px;
+    object-fit: cover;
+    border-radius: 5px;
+    margin-right: auto;
+    margin-left: auto;
+  }
+}
